@@ -5,18 +5,18 @@
 - { day: 3, prompt: "Questionable Snack", order: 4 }
 - { day: 4, prompt: "Stuffing Incident", order: 21, size: wide }
 - { day: 5, prompt: "Suspicious Parcel", order: 12 }
-- { day: 6, prompt: "Ornament Disaster", order: 1, size: tall }
+- { day: 6, prompt: "Extremely Small Tree", order: 1, size: tall }
 - { day: 7, prompt: "Honk", order: 15, size: big }
 - { day: 8, prompt: "Unfortunate Hat", order: 6 }
 - { day: 9, prompt: "Festive Crush", order: 23, size: wide }
 - { day: 10, prompt: "Wrapped Wrong", order: 3 }
-- { day: 11, prompt: "Extremely Small Tree", order: 19, size: tall }
+- { day: 11, prompt: "Unmanageable Stocking", order: 19, size: tall }
 - { day: 12, prompt: "Ominous Pudding", order: 8, size: tall }
-- { day: 13, prompt: "Sparkly Beast", order: 14 }
+- { day: 13, prompt: "Overdecorated Beast", order: 14 }
 - { day: 14, prompt: "Disappointing Cracker", order: 2 }
-- { day: 15, prompt: "Ridiculous Proportions", order: 20, size: wide }
+- { day: 15, prompt: "Ridiculous Bow", order: 20, size: wide }
 - { day: 16, prompt: "Raging Sprout", order: 11, size: tall }
-- { day: 17, prompt: "Weirdly Aggressive", order: 5 }
+- { day: 17, prompt: "Oh Deer", order: 5 }
 - { day: 18, prompt: "Unnecessary Sleeves", order: 16, size: tall }
 - { day: 19, prompt: "Tangled", order: 24, size: full }
 - { day: 20, prompt: "Cold Toes", order: 7 }
