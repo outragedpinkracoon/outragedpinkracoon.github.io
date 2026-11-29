@@ -129,7 +129,7 @@
   display: flex; align-items: flex-start; justify-content: flex-start;
   padding: clamp(0.4rem, 6cqi, 1rem);
 }
-.door-number { font-family: var(--font-display); font-size: clamp(1.8rem, 34cqi, 7rem); line-height: 0.85; }
+.door-number { font-family: var(--font-display); font-size: clamp(1.8rem, min(34cqi, 62cqh), 7rem); line-height: 0.85; }
 .door-slot:nth-child(3n) .door-number { font-family: var(--font-editorial); font-style: italic; }
 .door-slot:nth-child(4n+1) .door-face { justify-content: flex-end; }
 .door-slot:nth-child(5n+2) .door-face { align-items: flex-end; }
