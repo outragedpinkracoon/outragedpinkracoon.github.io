@@ -123,6 +123,26 @@
     });
   });
 
+  const reset = root.querySelector('.advent-reset');
+  reset?.addEventListener('click', () => {
+    root.querySelectorAll('.door.is-open').forEach(door => {
+      const n = door.dataset.day;
+      door.classList.remove('is-open');
+      door.setAttribute('aria-expanded', 'false');
+      door.setAttribute('aria-label', `Day ${n}`);
+    });
+    opened.clear();
+    early = 0;
+    save();
+    say('All doors shut. Nobody saw anything.');
+  });
+
+  // The list link (or arriving at #the-list) opens the list as well as jumping to it.
+  const list = root.querySelector('#the-list');
+  const openList = () => { if (list) list.open = true; };
+  root.querySelector('.advent-list-link')?.addEventListener('click', openList);
+  if (location.hash === '#the-list') openList();
+
   const copy = root.querySelector('.copy-tag');
   copy?.addEventListener('click', async () => {
     try {

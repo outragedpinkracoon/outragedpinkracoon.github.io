@@ -23,6 +23,12 @@
 .advent-word { display: block; font-family: var(--font-editorial); font-style: italic; font-size: clamp(3rem, 15vw, 12.5rem); color: var(--pink); margin-left: clamp(1rem, 22vw, 18rem); transform: rotate(-3deg); transform-origin: left; }
 .advent-stop { color: var(--paper); }
 .advent-sub { font-family: var(--font-editorial); font-size: clamp(1.1rem, 2.5vw, 1.6rem); margin: 1.5rem 0 0; max-width: 30ch; }
+.advent-sub-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 2rem; margin-top: 1.5rem; }
+.advent-sub-row .advent-sub { margin: 0; }
+.advent-list-link { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pink); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 0.15em; }
+.advent-list-link:hover { color: var(--paper); }
+.advent-list-link:focus-visible { outline: 3px dashed var(--pink); outline-offset: 4px; }
+.spoilers { scroll-margin-top: 2rem; }
 
 /* The board. Doors are shuffled and sized like a real advent calendar. */
 .doors {
@@ -96,7 +102,7 @@
 .door-slot:nth-child(6n) .door-prompt-text { background: var(--paper); padding: 0 0.15em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .door-slot:nth-child(5n+4) .door-inside { justify-content: flex-start; }
 .door-slot:nth-child(5n+4) .door-prompt { transform: rotate(-4deg); transform-origin: left top; margin-top: 0.3em; }
-.door-slot.door-full .door-prompt { font-size: clamp(2rem, 5.5cqi, 4.2rem); line-height: 1.15; }
+.door-slot.door-full .door-prompt { font-size: clamp(1.2rem, 7cqi, 4.2rem); line-height: 1.15; }
 .door-slot.door-honk .door-inside { background: var(--pink); color: var(--ink); justify-content: center; }
 .door-slot.door-honk .door-prompt { -webkit-text-stroke: 0; font-family: var(--font-display); font-style: normal; text-transform: uppercase; color: var(--ink); font-size: clamp(2rem, 40cqi, 9rem); line-height: 0.85; transform: rotate(-6deg); }
 
@@ -132,6 +138,14 @@
 .door-honk.is-honking { animation: honk 400ms; }
 @keyframes honk { 30% { transform: scale(1.06) rotate(-2deg); } 60% { transform: scale(0.98) rotate(1deg); } }
 
+
+.advent-reset-row { margin: 1.25rem 0 0; display: flex; justify-content: flex-end; }
+.advent-reset {
+  font: inherit; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+  background: none; color: var(--paper); border: 1px solid currentColor; padding: 0.45rem 0.8rem; cursor: pointer;
+}
+.advent-reset:hover { color: var(--pink); }
+.advent-reset:focus-visible { outline: 3px dashed var(--pink); outline-offset: 4px; }
 
 /* Rules and hashtag. */
 .advent-rules { margin-top: clamp(3rem, 8vw, 6rem); display: grid; gap: 1.5rem; max-width: 46rem; }

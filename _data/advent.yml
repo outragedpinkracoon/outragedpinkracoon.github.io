@@ -3,12 +3,12 @@
 - { day: 1, prompt: "Dubious Snowman", order: 9, size: big }
 - { day: 2, prompt: "Fancy Pigeon", order: 17, size: wide }
 - { day: 3, prompt: "Questionable Snack", order: 4 }
-- { day: 4, prompt: "Questionable Comfort", order: 21, size: wide }
+- { day: 4, prompt: "Stuffing Incident", order: 21, size: wide }
 - { day: 5, prompt: "Suspicious Parcel", order: 12 }
 - { day: 6, prompt: "Ornament Disaster", order: 1, size: tall }
 - { day: 7, prompt: "Honk", order: 15, size: big }
 - { day: 8, prompt: "Unfortunate Hat", order: 6 }
-- { day: 9, prompt: "Questionable Romance", order: 23, size: wide }
+- { day: 9, prompt: "Ill-Advised Romance", order: 23, size: wide }
 - { day: 10, prompt: "Wrapped Wrong", order: 3 }
 - { day: 11, prompt: "Extremely Small Tree", order: 19, size: tall }
 - { day: 12, prompt: "Unhinged Pudding", order: 8, size: tall }
@@ -17,10 +17,10 @@
 - { day: 15, prompt: "Ridiculous Proportions", order: 20, size: wide }
 - { day: 16, prompt: "Raging Sprout", order: 11, size: tall }
 - { day: 17, prompt: "Weirdly Aggressive", order: 5 }
-- { day: 18, prompt: "Extravagant Sweater", order: 16, size: tall }
-- { day: 19, prompt: "Tangled", order: 24, size: full }
+- { day: 18, prompt: "Unnecessary Sleeves", order: 16, size: tall }
+- { day: 19, prompt: "Hopelessly Tangled", order: 24, size: full }
 - { day: 20, prompt: "Cold Toes", order: 7 }
-- { day: 21, prompt: "Questionable Cheese", order: 18 }
-- { day: 22, prompt: "Festive Disguise", order: 10, size: wide }
+- { day: 21, prompt: "Alarming Cheese", order: 18 }
+- { day: 22, prompt: "Unlikely Disguise", order: 10, size: wide }
 - { day: 23, prompt: "Bauble Thief", order: 22 }
 - { day: 24, prompt: "Unconvincing Santa", order: 13, size: big }
