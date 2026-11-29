@@ -108,7 +108,7 @@
 .door-slot:nth-child(6n) .door-prompt-text { background: var(--paper); padding: 0 0.15em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .door-slot:nth-child(5n+4) .door-inside { justify-content: flex-start; }
 .door-slot:nth-child(5n+4) .door-prompt { transform: rotate(-4deg); transform-origin: left top; margin-top: 0.3em; }
-.door-slot.door-full .door-prompt { font-size: clamp(1.2rem, 7cqi, 4.2rem); line-height: 1.15; }
+.door-slot.door-full .door-prompt { font-size: clamp(2rem, 9cqi, 8rem); position: relative; z-index: 2; } /* Tangled deliberately spills out of its box */
 .door-slot.door-honk .door-inside { background: var(--pink); color: var(--ink); justify-content: center; }
 .door-slot.door-honk .door-prompt { -webkit-text-stroke: 0; font-family: var(--font-display); font-style: normal; text-transform: uppercase; color: var(--ink); font-size: clamp(2rem, 40cqi, 9rem); line-height: 0.85; transform: rotate(-6deg); }
 
@@ -145,7 +145,7 @@
 @keyframes honk { 30% { transform: scale(1.06) rotate(-2deg); } 60% { transform: scale(0.98) rotate(1deg); } }
 
 
-.advent-reset-row { margin: 1.25rem 0 0; display: flex; justify-content: flex-end; }
+.advent-reset-row { margin: clamp(1.5rem, 7vw, 5.5rem) 0 0; display: flex; justify-content: flex-end; }
 .advent-reset {
   font: inherit; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
   background: none; color: var(--paper); border: 1px solid currentColor; padding: 0.45rem 0.8rem; cursor: pointer;

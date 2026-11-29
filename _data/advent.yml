@@ -18,7 +18,7 @@
 - { day: 16, prompt: "Raging Sprout", order: 11, size: tall }
 - { day: 17, prompt: "Weirdly Aggressive", order: 5 }
 - { day: 18, prompt: "Unnecessary Sleeves", order: 16, size: tall }
-- { day: 19, prompt: "Hopelessly Tangled", order: 24, size: full }
+- { day: 19, prompt: "Tangled", order: 24, size: full }
 - { day: 20, prompt: "Cold Toes", order: 7 }
 - { day: 21, prompt: "Alarming Cheese", order: 18 }
 - { day: 22, prompt: "Unlikely Disguise", order: 10, size: wide }
