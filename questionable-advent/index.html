@@ -18,7 +18,13 @@ hashtag: QuestionableAdvent
   <header class="advent-heading">
     <p class="advent-kicker">1–24 December {{ page.advent_year }}</p>
     <h1><span class="advent-the">The</span> <span class="advent-questionable">Questionable</span> <span class="advent-word">Advent<span class="advent-stop">.</span></span></h1>
-    <div class="advent-sub-row"><p class="advent-sub"><em>24 days of artistic misconduct.</em></p><a class="advent-list-link" href="#the-list">Just give me the list ↓</a></div>
+    <div class="advent-intro">
+      <p class="advent-sub"><em>24 days of artistic <span>misconduct</span>.</em></p>
+      <div class="advent-intro-body">
+        <p class="advent-blurb">Honestly, I just wanted something fun and daft to draw in December. So I wrote 24 prompts. Some are a bit odd, some are properly stupid, and one of them is just a noise. Draw along if you fancy it, and skip the ones you don't.</p>
+        <a class="advent-list-link" href="#the-list">Just give me the list ↓</a>
+      </div>
+    </div>
   </header>
   <section class="advent-board" aria-labelledby="board-title">
     <h2 id="board-title" class="visually-hidden">The calendar</h2>
@@ -52,9 +58,6 @@ hashtag: QuestionableAdvent
       </ol>
     </details>
   </section>
-  <nav class="advent-signoffs" aria-label="Follow along">
-    <a class="advent-signoff" href="https://cara.app/outragedpinkracoon"><span>Follow me on <em>Cara</em></span><span aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
-    <a class="advent-signoff" href="https://outragedpinkracoon.substack.com/"><span>Read me on <em>Substack</em></span><span aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
-  </nav>
+  <p class="advent-signoff"><span>Follow me on <a href="https://cara.app/outragedpinkracoon"><em>Cara</em></a> and <a href="https://outragedpinkracoon.substack.com/"><em>Substack</em></a></span><span aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></p>
   <footer class="advent-footer"><span>Made with considerable care and questionable judgement.</span><a href="{{ "/" | relative_url }}">outragedpinkracoon.com</a></footer>
 </div>
