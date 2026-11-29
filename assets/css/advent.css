@@ -51,8 +51,14 @@
 .door-tall { grid-row: span 2; }
 .door-big { grid-column: span 2; grid-row: span 2; }
 .door-full { grid-column: 1 / -1; }
+/* 4-column (tablet) layout is two squares short of a clean rectangle; widen two doors there only. */
+@media (min-width: 40rem) and (max-width: 63.999rem) {
+  .door-slot[data-day="5"], .door-slot[data-day="13"] { grid-column: span 2; }
+}
 
-.door-slot { perspective: 900px; container-type: inline-size; }
+.door-slot { perspective: 900px; container-type: size; }
+/* Every door clips its contents except Tangled's strip, which spills on purpose. */
+.door-slot:not(.door-full) .door-inside { overflow: hidden; }
 /* A note pinned to the door you just poked. */
 .door-note {
   position: absolute; left: 0; top: 0; z-index: 3;
@@ -84,7 +90,7 @@
   box-shadow: inset 0 0 0 1px rgb(238 234 221 / 0.25), inset 0 0.6rem 1.4rem rgb(0 0 0 / 0.7);
 }
 .door-day { font-family: var(--font-mono); font-size: clamp(0.6rem, 8cqi, 0.8rem); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; }
-.door-prompt { font-family: var(--font-editorial); font-style: italic; color: var(--pink); font-size: clamp(0.7rem, min(15cqi, 150cqi / var(--chars, 10)), 3rem); line-height: 0.95; overflow-wrap: normal; hyphens: none; visibility: hidden; }
+.door-prompt { font-family: var(--font-editorial); font-style: italic; color: var(--pink); font-size: clamp(0.7rem, min(15cqi, 150cqi / var(--chars, 10), 30cqh), 3rem); line-height: 0.95; overflow-wrap: normal; hyphens: none; visibility: hidden; }
 .door.is-open .door-prompt { visibility: visible; }
 
 /* Behind-the-door variety: six treatments, on a different rhythm to the door faces. */

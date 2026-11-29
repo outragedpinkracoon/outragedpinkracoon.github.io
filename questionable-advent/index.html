@@ -13,7 +13,6 @@ hashtag: QuestionableAdvent
 <div class="advent" data-year="{{ page.advent_year }}">
   <nav class="advent-nav" aria-label="Advent navigation">
     <a href="{{ "/" | relative_url }}">← Outraged Pink Racoon</a>
-    <a href="https://cara.app/outragedpinkracoon"><span>Mine on Cara</span><span aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
   </nav>
   <header class="advent-heading">
     <p class="advent-kicker">1–24 December {{ page.advent_year }}</p>
@@ -32,7 +31,7 @@ hashtag: QuestionableAdvent
       {% assign doors = site.data.advent | sort: "order" %}
       {% for d in doors %}
       {% assign longest = 0 %}{% assign words = d.prompt | split: " " %}{% for w in words %}{% if w.size > longest %}{% assign longest = w.size %}{% endif %}{% endfor %}
-      <li style="--chars: {{ longest }}" class="door-slot{% if d.size %} door-{{ d.size }}{% endif %}{% if d.day == 7 %} door-honk{% endif %}">
+      <li style="--chars: {{ longest }}" data-day="{{ d.day }}" class="door-slot{% if d.size %} door-{{ d.size }}{% endif %}{% if d.day == 7 %} door-honk{% endif %}">
         <button class="door" type="button" data-day="{{ d.day }}" aria-expanded="false" aria-label="Day {{ d.day }}">
           <span class="door-inside" aria-hidden="true"><span class="door-day">Day {{ d.day }}</span><span class="door-prompt"><span class="door-prompt-text">{{ d.prompt }}</span></span></span>
           <span class="door-face" aria-hidden="true"><span class="door-number">{{ d.day }}</span></span>
