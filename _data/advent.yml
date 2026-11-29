@@ -12,7 +12,7 @@
 - { day: 10, prompt: "Wrapped Wrong", order: 3 }
 - { day: 11, prompt: "Unmanageable Stocking", order: 19, size: tall }
 - { day: 12, prompt: "Ominous Pudding", order: 8, size: tall }
-- { day: 13, prompt: "Overdecorated Beast", order: 14 }
+- { day: 13, prompt: "Sparkly Beast", order: 14 }
 - { day: 14, prompt: "Disappointing Cracker", order: 2 }
 - { day: 15, prompt: "Ridiculous Bow", order: 20, size: wide }
 - { day: 16, prompt: "Raging Sprout", order: 11, size: tall }
