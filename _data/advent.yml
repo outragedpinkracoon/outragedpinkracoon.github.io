@@ -8,12 +8,12 @@
 - { day: 6, prompt: "Ornament Disaster", order: 1, size: tall }
 - { day: 7, prompt: "Honk", order: 15, size: big }
 - { day: 8, prompt: "Unfortunate Hat", order: 6 }
-- { day: 9, prompt: "Ill-Advised Romance", order: 23, size: wide }
+- { day: 9, prompt: "Festive Crush", order: 23, size: wide }
 - { day: 10, prompt: "Wrapped Wrong", order: 3 }
 - { day: 11, prompt: "Extremely Small Tree", order: 19, size: tall }
-- { day: 12, prompt: "Unhinged Pudding", order: 8, size: tall }
-- { day: 13, prompt: "Tinsel Beast", order: 14 }
-- { day: 14, prompt: "Festive Mushroom", order: 2 }
+- { day: 12, prompt: "Ominous Pudding", order: 8, size: tall }
+- { day: 13, prompt: "Sparkly Beast", order: 14 }
+- { day: 14, prompt: "Disappointing Cracker", order: 2 }
 - { day: 15, prompt: "Ridiculous Proportions", order: 20, size: wide }
 - { day: 16, prompt: "Raging Sprout", order: 11, size: tall }
 - { day: 17, prompt: "Weirdly Aggressive", order: 5 }
