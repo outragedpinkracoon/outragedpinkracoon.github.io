@@ -25,7 +25,7 @@ hashtag: QuestionableAdvent
       {% assign longest = 0 %}{% assign words = d.prompt | split: " " %}{% for w in words %}{% if w.size > longest %}{% assign longest = w.size %}{% endif %}{% endfor %}
       <li style="--chars: {{ longest }}" class="door-slot{% if d.size %} door-{{ d.size }}{% endif %}{% if d.day == 7 %} door-honk{% endif %}">
         <button class="door" type="button" data-day="{{ d.day }}" aria-expanded="false" aria-label="Day {{ d.day }}">
-          <span class="door-inside" aria-hidden="true"><span class="door-day">Day {{ d.day }}</span><span class="door-prompt">{{ d.prompt }}</span></span>
+          <span class="door-inside" aria-hidden="true"><span class="door-day">Day {{ d.day }}</span><span class="door-prompt"><span class="door-prompt-text">{{ d.prompt }}</span></span></span>
           <span class="door-face" aria-hidden="true"><span class="door-number">{{ d.day }}</span></span>
         </button>
       </li>

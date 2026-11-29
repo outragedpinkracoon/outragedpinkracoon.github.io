@@ -75,6 +75,31 @@
 .door-prompt { font-family: var(--font-editorial); font-style: italic; color: var(--pink); font-size: clamp(0.7rem, min(15cqi, 150cqi / var(--chars, 10)), 3rem); line-height: 0.95; overflow-wrap: normal; hyphens: none; visibility: hidden; }
 .door.is-open .door-prompt { visibility: visible; }
 
+/* Behind-the-door variety: six treatments, on a different rhythm to the door faces. */
+.door-slot:nth-child(6n+2) .door-prompt,
+.door-slot:nth-child(6n+4) .door-prompt,
+.door-slot:nth-child(6n+5) .door-prompt { font-family: var(--font-display); font-style: normal; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.88; }
+/* 2: pink panel, black caps */
+.door-slot:nth-child(6n+2) .door-inside { background: var(--pink); color: var(--ink); box-shadow: inset 0 0.6rem 1.4rem rgb(0 0 0 / 0.35); }
+.door-slot:nth-child(6n+2) .door-prompt { color: var(--ink); }
+/* 3: cream italic, pink underline */
+.door-slot:nth-child(6n+3) .door-prompt { color: var(--paper); text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 0.08em; text-underline-offset: 0.12em; line-height: 1.05; }
+/* 4: hollow pink caps */
+.door-slot:nth-child(6n+4) .door-prompt { color: transparent; -webkit-text-stroke: max(1px, 0.035em) var(--pink); }
+@container (max-width: 240px) {
+  .door-slot:nth-child(6n+4) .door-prompt { color: var(--pink); -webkit-text-stroke: 0; }
+}
+/* 5: cream caps */
+.door-slot:nth-child(6n+5) .door-prompt { color: var(--paper); }
+/* 6: cream highlighter strips */
+.door-slot:nth-child(6n) .door-prompt { color: var(--ink); line-height: 1.25; }
+.door-slot:nth-child(6n) .door-prompt-text { background: var(--paper); padding: 0 0.15em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.door-slot:nth-child(5n+4) .door-inside { justify-content: flex-start; }
+.door-slot:nth-child(5n+4) .door-prompt { transform: rotate(-4deg); transform-origin: left top; margin-top: 0.3em; }
+.door-slot.door-full .door-prompt { font-size: clamp(2rem, 5.5cqi, 4.2rem); line-height: 1.15; }
+.door-slot.door-honk .door-inside { background: var(--pink); color: var(--ink); justify-content: center; }
+.door-slot.door-honk .door-prompt { -webkit-text-stroke: 0; font-family: var(--font-display); font-style: normal; text-transform: uppercase; color: var(--ink); font-size: clamp(2rem, 40cqi, 9rem); line-height: 0.85; transform: rotate(-6deg); }
+
 /* The door: paper with a perforated edge. */
 .door-face {
   position: absolute; inset: 0;
