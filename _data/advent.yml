@@ -1,7 +1,7 @@
 # The Questionable Advent. `order` shuffles the doors like a proper advent calendar;
 # `size` is wide, tall, big or full (omit for a normal door).
 - { day: 1, prompt: "Dubious Snowman", order: 9, size: big }
-- { day: 2, prompt: "Fancy Pigeon", order: 17, size: wide }
+- { day: 2, prompt: "Fancy Bird", order: 17, size: wide }
 - { day: 3, prompt: "Questionable Snack", order: 4 }
 - { day: 4, prompt: "Stuffing Incident", order: 21, size: wide }
 - { day: 5, prompt: "Suspicious Parcel", order: 12 }
