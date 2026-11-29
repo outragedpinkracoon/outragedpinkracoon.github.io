@@ -1,0 +1,52 @@
+---
+layout: default
+title: The Questionable Advent
+description: "24 days of artistic misconduct. A drawing prompt a day from 1 to 24 December, by Outraged Pink Racoon. Draw along and post on Cara with #QuestionableAdvent."
+permalink: /questionable-advent/
+advent: true
+advent_year: 2026
+hashtag: QuestionableAdvent
+---
+<div class="advent" data-year="{{ page.advent_year }}">
+  <nav class="advent-nav" aria-label="Advent navigation">
+    <a href="{{ "/" | relative_url }}">← Outraged Pink Racoon</a>
+    <a href="https://cara.app/outragedpinkracoon"><span>Mine on Cara</span><span aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
+  </nav>
+  <header class="advent-heading">
+    <p class="advent-kicker">1–24 December {{ page.advent_year }}</p>
+    <h1><span class="advent-the">The</span> <span class="advent-questionable">Questionable</span> <span class="advent-word">Advent<span class="advent-stop">.</span></span></h1>
+    <p class="advent-sub"><em>24 days of artistic misconduct.</em></p>
+  </header>
+  <section class="advent-board" aria-labelledby="board-title">
+    <h2 id="board-title" class="visually-hidden">The calendar</h2>
+    <ul class="doors">
+      {% assign doors = site.data.advent | sort: "order" %}
+      {% for d in doors %}
+      {% assign longest = 0 %}{% assign words = d.prompt | split: " " %}{% for w in words %}{% if w.size > longest %}{% assign longest = w.size %}{% endif %}{% endfor %}
+      <li style="--chars: {{ longest }}" class="door-slot{% if d.size %} door-{{ d.size }}{% endif %}{% if d.day == 7 %} door-honk{% endif %}">
+        <button class="door" type="button" data-day="{{ d.day }}" aria-expanded="false" aria-label="Day {{ d.day }}">
+          <span class="door-inside" aria-hidden="true"><span class="door-day">Day {{ d.day }}</span><span class="door-prompt">{{ d.prompt }}</span></span>
+          <span class="door-face" aria-hidden="true"><span class="door-number">{{ d.day }}</span></span>
+        </button>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="advent-status visually-hidden" role="status" aria-live="polite"></p>
+  </section>
+  <section class="advent-rules" aria-labelledby="rules-title">
+    <h2 id="rules-title">How this works</h2>
+    <ol>
+      <li>One door a day, one prompt behind each. Or open the lot now and plan ahead. I'm not your mum.</li>
+      <li>Draw it. Beautifully, badly, sideways, whatever.</li>
+      <li>Post it on Cara with the hashtag. I'll be doing the same, with variable dignity.</li>
+    </ol>
+    <p class="hashtag-row"><span class="hashtag">#{{ page.hashtag }}</span><button class="copy-tag" type="button" data-tag="#{{ page.hashtag }}">Copy</button></p>
+    <details class="spoilers">
+      <summary>Just give me the list <span>(for copying, printing or sticking on the fridge)</span></summary>
+      <ol>
+        {% for d in site.data.advent %}<li>{{ d.prompt }}</li>{% endfor %}
+      </ol>
+    </details>
+  </section>
+  <footer class="advent-footer"><span>Made with considerable care and questionable judgement.</span><a href="{{ "/" | relative_url }}">outragedpinkracoon.com</a></footer>
+</div>

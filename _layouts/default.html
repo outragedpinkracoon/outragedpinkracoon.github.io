@@ -18,6 +18,10 @@
     {% if page.art %}
     <link rel="stylesheet" href="{{ '/assets/css/art.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% endif %}
+    {% if page.advent %}
+    <link rel="stylesheet" href="{{ '/assets/css/advent.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script src="{{ '/assets/js/advent.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    {% endif %}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

@@ -1,0 +1,139 @@
+/* The Questionable Advent: cream paper doors cut into a black page. */
+.advent {
+  --paper: var(--color-text);
+  --ink: var(--color-background);
+  --pink: var(--color-accent);
+  max-width: 78rem;
+  position: relative;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 3rem) clamp(0.75rem, 4vw, 3rem) 3rem;
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.advent-nav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.9rem; }
+.advent-nav a { display: inline-flex; gap: 0.35em; align-items: center; text-decoration: none; }
+.advent-nav a:hover { color: var(--pink); }
+
+/* Heading: big, slightly unruly. */
+.advent-heading { margin: clamp(2rem, 8vw, 6rem) 0 clamp(2rem, 6vw, 4rem); }
+.advent-kicker { font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink); margin: 0 0 1rem; }
+.advent-heading h1 { margin: 0; line-height: 0.82; font-weight: normal; }
+.advent-the { display: block; font-family: var(--font-editorial); font-style: italic; font-size: clamp(1.5rem, 5vw, 3.5rem); margin-left: 0.1em; }
+.advent-questionable { display: block; font-family: var(--font-display); text-transform: uppercase; font-size: clamp(2.2rem, 13vw, 12rem); letter-spacing: -0.01em; }
+.advent-word { display: block; font-family: var(--font-editorial); font-style: italic; font-size: clamp(3rem, 15vw, 12.5rem); color: var(--pink); margin-left: clamp(1rem, 22vw, 18rem); transform: rotate(-3deg); transform-origin: left; }
+.advent-stop { color: var(--paper); }
+.advent-sub { font-family: var(--font-editorial); font-size: clamp(1.1rem, 2.5vw, 1.6rem); margin: 1.5rem 0 0; max-width: 30ch; }
+
+/* The board. Doors are shuffled and sized like a real advent calendar. */
+.doors {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: clamp(5.5rem, 26vw, 9rem);
+  grid-auto-flow: dense;
+  gap: clamp(0.4rem, 1.5vw, 1rem);
+}
+@media (min-width: 40rem) { .doors { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(7rem, 16vw, 10rem); } }
+@media (min-width: 64rem) { .doors { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: clamp(8rem, 11vw, 12rem); } }
+.door-wide { grid-column: span 2; }
+.door-tall { grid-row: span 2; }
+.door-big { grid-column: span 2; grid-row: span 2; }
+.door-full { grid-column: 1 / -1; }
+
+.door-slot { perspective: 900px; container-type: inline-size; }
+/* A note pinned to the door you just poked. */
+.door-note {
+  position: absolute; left: 0; top: 0; z-index: 3;
+  width: max-content; max-width: min(20rem, calc(100vw - 1rem));
+  transform: translateY(0.4rem) rotate(-2deg);
+  padding: 0.45rem 0.7rem;
+  background: var(--pink); color: var(--ink);
+  font-family: var(--font-editorial); font-style: italic; font-size: 1rem; line-height: 1.2; text-align: center;
+  box-shadow: 0.3rem 0.3rem 0 var(--ink);
+  opacity: 0; pointer-events: none;
+  transition: opacity 200ms, transform 200ms;
+}
+.door-note.is-showing { opacity: 1; transform: rotate(-2deg); }
+.door {
+  all: unset;
+  box-sizing: border-box;
+  position: relative; display: block; width: 100%; height: 100%;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.door:focus-visible { outline: 3px dashed var(--pink); outline-offset: 5px; }
+
+/* Behind the door: black, pink prompt. */
+.door-inside {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(0.4rem, 7cqi, 1.1rem);
+  background: #0d0d0c;
+  box-shadow: inset 0 0 0 1px rgb(238 234 221 / 0.25), inset 0 0.6rem 1.4rem rgb(0 0 0 / 0.7);
+}
+.door-day { font-family: var(--font-mono); font-size: clamp(0.6rem, 8cqi, 0.8rem); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; }
+.door-prompt { font-family: var(--font-editorial); font-style: italic; color: var(--pink); font-size: clamp(0.7rem, min(15cqi, 150cqi / var(--chars, 10)), 3rem); line-height: 0.95; overflow-wrap: normal; hyphens: none; visibility: hidden; }
+.door.is-open .door-prompt { visibility: visible; }
+
+/* The door: paper with a perforated edge. */
+.door-face {
+  position: absolute; inset: 0;
+  background: var(--paper); color: var(--ink);
+  outline: 2px dashed rgb(25 25 23 / 0.35); outline-offset: -6px;
+  transform-origin: left center;
+  transition: transform 700ms cubic-bezier(.3, 1.4, .5, 1), box-shadow 700ms;
+  backface-visibility: hidden;
+  display: flex; align-items: flex-start; justify-content: flex-start;
+  padding: clamp(0.4rem, 6cqi, 1rem);
+}
+.door-number { font-family: var(--font-display); font-size: clamp(1.8rem, 34cqi, 7rem); line-height: 0.85; }
+.door-slot:nth-child(3n) .door-number { font-family: var(--font-editorial); font-style: italic; }
+.door-slot:nth-child(4n+1) .door-face { justify-content: flex-end; }
+.door-slot:nth-child(5n+2) .door-face { align-items: flex-end; }
+/* Every door gives a little on hover; today's sits ajar, showing a sliver of black. */
+.door:not(.is-open):hover .door-face { transform: rotateY(-12deg); }
+.door.is-today:not(.is-open) .door-face { transform: rotateY(-14deg); }
+.door.is-today:not(.is-open):hover .door-face { transform: rotateY(-26deg); }
+.door.is-open .door-face { transform: rotateY(-108deg); box-shadow: -1rem 0 1.5rem rgb(0 0 0 / 0.5); }
+
+/* Today. */
+.door.is-today .door-face { background: var(--pink); }
+.door.is-today .door-face::after {
+  content: "today"; position: absolute; right: 0.5rem; bottom: 0.4rem;
+  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+}
+.door.is-today.is-open .door-face::after { content: none; }
+
+.door-honk.is-honking { animation: honk 400ms; }
+@keyframes honk { 30% { transform: scale(1.06) rotate(-2deg); } 60% { transform: scale(0.98) rotate(1deg); } }
+
+
+/* Rules and hashtag. */
+.advent-rules { margin-top: clamp(3rem, 8vw, 6rem); display: grid; gap: 1.5rem; max-width: 46rem; }
+.advent-rules h2 { margin: 0; font-family: var(--font-display); font-weight: normal; text-transform: uppercase; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 0.9; }
+.advent-rules > ol { margin: 0; padding-left: 1.4em; font-size: 1.1rem; line-height: 1.5; display: grid; gap: 0.4rem; }
+.advent-rules > ol li::marker { color: var(--pink); font-family: var(--font-display); }
+.hashtag-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; margin: 0; }
+.hashtag { font-family: var(--font-editorial); font-style: italic; font-size: clamp(1.6rem, 7vw, 3.4rem); color: var(--pink); overflow-wrap: anywhere; }
+.copy-tag {
+  font: inherit; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+  background: none; color: var(--paper); border: 1px solid currentColor; padding: 0.45rem 0.8rem; cursor: pointer;
+}
+.copy-tag:hover { color: var(--pink); }
+.copy-tag:focus-visible { outline: 3px dashed var(--pink); outline-offset: 4px; }
+.spoilers summary { cursor: pointer; font-family: var(--font-editorial); font-size: 1.1rem; }
+.spoilers summary span { opacity: 0.6; font-style: italic; }
+.spoilers summary:focus-visible { outline: 3px dashed var(--pink); outline-offset: 4px; }
+.spoilers ol { columns: 2 12rem; margin: 1rem 0 0; padding-left: 1.6em; line-height: 1.6; }
+
+.advent-footer { margin-top: clamp(3rem, 8vw, 6rem); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 2rem; font-size: 0.85rem; opacity: 0.75; }
+
+@media (prefers-reduced-motion: reduce) {
+  .door-face { transition: none; }
+  .door.is-open .door-face { transform: none; opacity: 0; }
+  .door:not(.is-open):hover .door-face { transform: none; }
+  .door.is-today:not(.is-open) .door-face, .door.is-today:not(.is-open):hover .door-face { transform: rotateY(-14deg); }
+  .door-note { transition: none; }
+  .door-honk.is-honking { animation: none; }
+  .advent-word { transform: none; }
+}
