@@ -139,6 +139,15 @@
 .door.is-today:not(.is-open):hover .door-face { transform: rotateY(-26deg); }
 .door.is-open .door-face { transform: rotateY(-108deg); box-shadow: -1rem 0 1.5rem rgb(0 0 0 / 0.5); }
 
+/* Christmas Eve gets the candy-cane frame, shut or open: real diagonal stripes painted under a padding-box fill. */
+.door-slot[data-day="24"] { --cane: repeating-linear-gradient(-45deg, var(--pink) 0 0.6rem, var(--paper) 0.6rem 1.2rem) border-box; }
+.door-slot[data-day="24"] .door-face,
+.door-slot[data-day="24"] .door-inside { border: clamp(0.6rem, 5cqi, 1.1rem) solid transparent; }
+.door-slot[data-day="24"] .door-face { background: linear-gradient(var(--paper), var(--paper)) padding-box, var(--cane); outline: none; }
+.door-slot[data-day="24"] .door-inside { background: #0d0d0c; }
+.door-slot[data-day="24"] .door.is-open .door-inside { background: linear-gradient(#0d0d0c, #0d0d0c) padding-box, var(--cane); }
+.door-slot[data-day="24"] .door.is-today .door-face { background: linear-gradient(var(--pink), var(--pink)) padding-box, var(--cane); }
+
 /* Today. */
 .door.is-today .door-face { background: var(--pink); }
 .door.is-today .door-face::after {
