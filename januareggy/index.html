@@ -5,7 +5,7 @@ description: "31 eggy drawing prompts, one for every day of January, from Outrag
 permalink: /januareggy/
 image:
   path: /assets/images/januareggy/31.jpg
-  alt: A full English breakfast on a teal background.
+  alt: A full English breakfast with beans and vine tomatoes on a wooden table.
 eggy: true
 eggy_year: 2027
 ---
@@ -15,16 +15,16 @@ eggy_year: 2027
     <p class="eggy-kicker">1–31 January {{ page.eggy_year }}</p>
     <h1>Januar<span class="eggy-hyphen">-</span><em>eggy<span class="eggy-yolk" aria-hidden="true"></span></em></h1>
     <p class="eggy-blurb">31 days, 31 eggs. A new one gets chucked on the table every day. Draw it, mangle it, give it legs. No rules, no pressure, no refunds.</p>
-    <p class="eggy-small">The photos are just prompts, some from Unsplash and some cooked up by AI. The drawings are yours. Share them with <strong>#Januareggy</strong>.</p>
+    <p class="eggy-small">The photos are just prompts, all from Unsplash. The drawings are yours. Share them with <strong>#Januareggy</strong>.</p>
   </header>
   <ol class="table">
     {% for d in site.data.januareggy %}
     <li class="snap" data-day="{{ d.day }}">
       <button type="button" aria-haspopup="dialog">
         <img src="{{ '/assets/images/januareggy/' | relative_url }}{% if d.day < 10 %}0{% endif %}{{ d.day }}.jpg" alt="" width="720" height="720" loading="lazy">
-        <span class="snap-caption"><span class="snap-day">{{ d.day }} Jan</span> <span class="snap-prompt">{{ d.prompt }}</span>{% if d.photo %} <span class="snap-source">Photo: {{ d.credit }} / Unsplash</span>{% endif %}</span>
+        <span class="snap-caption"><span class="snap-day">{{ d.day }} Jan</span> <span class="snap-prompt">{{ d.prompt }}</span> <span class="snap-source">Photo: {{ d.credit }} / Unsplash</span></span>
       </button>
-      {% if d.credit != "" %}<span class="snap-credit" hidden><a href="https://unsplash.com/photos/{{ d.photo }}">Photo: {{ d.credit }} / Unsplash</a></span>{% else %}<span class="snap-credit" hidden>Image: AI generated</span>{% endif %}
+      <span class="snap-credit" hidden><a href="https://unsplash.com/photos/{{ d.photo }}">Photo: {{ d.credit }} / Unsplash</a></span>
     </li>
     {% endfor %}
   </ol>

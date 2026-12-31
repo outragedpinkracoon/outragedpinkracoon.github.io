@@ -1,32 +1,32 @@
-# Januar-eggy: one prompt per day. `credit` is the Unsplash photographer; blank means AI.
+# Januar-eggy: one prompt per day. `credit` is the Unsplash photographer.
 - { day: 1, prompt: "A Small Beginning", credit: "Leti Kugler", photo: "Y-n1xwofgKg" }
-- { day: 2, prompt: "Already Broken", credit: "" }
-- { day: 3, prompt: "Awkward Family Portrait", credit: "" }
-- { day: 4, prompt: "Reporting For Duty", credit: "" }
-- { day: 5, prompt: "Total Collapse", credit: "" }
-- { day: 6, prompt: "Tiny Freckled Gang", credit: "" }
-- { day: 7, prompt: "Lost The Plot", credit: "" }
-- { day: 8, prompt: "Frilly Knickers", credit: "" }
-- { day: 9, prompt: "The Odd One Out", credit: "" }
-- { day: 10, prompt: "Armoured Egg", credit: "" }
-- { day: 11, prompt: "Egg And Spoon Rivalry", credit: "" }
+- { day: 2, prompt: "Already Broken", credit: "Melani Sosa", photo: "5KYnLhwRO8Y" }
+- { day: 3, prompt: "Awkward Family Portrait", credit: "Erwin Bosman", photo: "vvA2XcxO1cw" }
+- { day: 4, prompt: "Reporting For Duty", credit: "Pawel Czerwinski", photo: "GGggRCtMi4Q" }
+- { day: 5, prompt: "Total Collapse", credit: "Jasmin Egger", photo: "vWtfT-o-UOA" }
+- { day: 6, prompt: "Tiny Freckled Gang", credit: "Kasia Derenda", photo: "uBsj_VLhHl0" }
+- { day: 7, prompt: "Lost The Plot", credit: "Daniel Jericó", photo: "iJP-hMgs_Qc" }
+- { day: 8, prompt: "Frilly Knickers", credit: "personalgraphic.com", photo: "8oNpesw9idE" }
+- { day: 9, prompt: "The Odd One Out", credit: "Denny Sachtleben", photo: "8zuy_d2AG5c" }
+- { day: 10, prompt: "Armoured Egg", credit: "Jon Fell", photo: "mXaNs5aYb1c" }
+- { day: 11, prompt: "Egg And Spoon Rivalry", credit: "Maria Kovalets", photo: "_PcDOvDwDXc" }
 - { day: 12, prompt: "Into The Void", credit: "Jonathan Cooper", photo: "Bl2PZj_TgpE" }
-- { day: 13, prompt: "Window Seat", credit: "" }
-- { day: 14, prompt: "Suspiciously Tanned", credit: "" }
-- { day: 15, prompt: "Emergency Evacuation", credit: "" }
+- { day: 13, prompt: "Window Seat", credit: "Eiliv Aceron", photo: "uAm1CZMdPCw" }
+- { day: 14, prompt: "Spread Too Thin", credit: "gabbiistudios", photo: "vue2wwXT3FM" }
+- { day: 15, prompt: "Emergency Evacuation", credit: "Olga Kudriavtseva", photo: "-xdFZnOESiY" }
 - { day: 16, prompt: "Four Of A Kind", credit: "Faris Mohammed", photo: "pVO700FnVH8" }
-- { day: 17, prompt: "Lid Off", credit: "" }
+- { day: 17, prompt: "Lid Off", credit: "Elena Leya", photo: "wLzkojKzAUc" }
 - { day: 18, prompt: "Flower Power", credit: "Wenping Wang", photo: "gjF9HPSz-pU" }
-- { day: 19, prompt: "Folding Under Pressure", credit: "" }
-- { day: 20, prompt: "Double Trouble", credit: "" }
-- { day: 21, prompt: "Sunday Mush", credit: "Imad 786", photo: "qla1_604R4c" }
-- { day: 22, prompt: "Absolute Devil", credit: "" }
+- { day: 19, prompt: "Folding Under Pressure", credit: "Igor Miske", photo: "N0u8bLrB_-g" }
+- { day: 20, prompt: "Triple Trouble", credit: "Hasan Almasi", photo: "HgsqAYgDt9U" }
+- { day: 21, prompt: "Sunday Mush", credit: "Scott Eckersley", photo: "yNlMPbRLBTI" }
+- { day: 22, prompt: "Absolute Devil", credit: "Олег Мороз", photo: "ZMXAT1eDIHM" }
 - { day: 23, prompt: "Six Go Forth", credit: "Fabrizio Bucella", photo: "8-V0kdrwNs4" }
-- { day: 24, prompt: "Split Personality", credit: "" }
-- { day: 25, prompt: "Bap Attack", credit: "" }
+- { day: 24, prompt: "Split Personality", credit: "Tu Trinh", photo: "feyPWtQtASA" }
+- { day: 25, prompt: "Bap Attack", credit: "Seb Reivers", photo: "em-5ukX8PYE" }
 - { day: 26, prompt: "A Suspicious Dozen", credit: "Kelly Neil", photo: "omEpnvmwWz0" }
-- { day: 27, prompt: "Old Married Couple", credit: "" }
-- { day: 28, prompt: "Having A Lie Down", credit: "" }
-- { day: 29, prompt: "Breakfast Meeting", credit: "Krisztina Papp", photo: "wIOBD2k3agQ" }
-- { day: 30, prompt: "Imposter Eggs", credit: "Ed Robertson", photo: "M_GUd7M6-K4" }
-- { day: 31, prompt: "The Full Bloody Lot", credit: "" }
+- { day: 27, prompt: "Old Married Couple", credit: "Mockup Graphics", photo: "2KwO5KWCeag" }
+- { day: 28, prompt: "Having A Lie Down", credit: "Leti Kugler", photo: "I-ykyShydj0" }
+- { day: 29, prompt: "Tasty Soldiers", credit: "Nik", photo: "WsYMKKQkR4o" }
+- { day: 30, prompt: "Cloning Accident", credit: "Tamanna Rumee", photo: "p-8A8Joo-Rc" }
+- { day: 31, prompt: "The Full Bloody Lot", credit: "Nima Naseri", photo: "lgPd02Dvmlc" }
