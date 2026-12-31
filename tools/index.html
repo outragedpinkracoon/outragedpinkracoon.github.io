@@ -11,7 +11,7 @@ permalink: /tools/
   <ul class="tools-list">
     {%- for tool in site.data.tools %}
     <li>
-      <a href="{{ tool.url | relative_url }}">{{ tool.name }} ↗</a>
+      <a href="{{ tool.url | relative_url }}" data-goatcounter-click="tool-{{ tool.name | slugify }}">{{ tool.name }} ↗</a>
       <p>{{ tool.blurb }}</p>
     </li>
     {%- endfor %}
