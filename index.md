@@ -18,7 +18,7 @@ image:
     
     <a class="destination destination-games" href="https://outragedracoongames.itch.io/"><span>Games</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
-    <a class="destination destination-eggy" href="{{ "/januareggy/" | relative_url }}"><span>Januar-eggy</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
+    <a class="destination destination-eggy" href="{{ "/januareggy/" | relative_url }}">{% include icons/egg.svg %}<span>Januar-eggy</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
     <a class="destination destination-coaching" href="https://www.outragedracooncoaching.com/"><span>Coaching</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
