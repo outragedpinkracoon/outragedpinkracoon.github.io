@@ -1,0 +1,10 @@
+# Tools live in their own repos. Each one here appears on /tools/ and in sitemap.xml.
+- name: Divinity Original Sin Enhanced Edition Build Planner
+  url: /dos1-planner/
+  blurb: Respeccing is a pain, so plan before you commit.
+- name: Divinity Original Sin Enhanced Edition Crafting Recipes
+  url: /dos1-planner/crafting.html
+  blurb: 499 recipes the game tells you nothing about.
+- name: WTF Mercury
+  url: /wtf-mercury/
+  blurb: Your astrological year of luck and fuckery. Also, whether Mercury is in retrograde right now.

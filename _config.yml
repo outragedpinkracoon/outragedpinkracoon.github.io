@@ -16,7 +16,6 @@ permalink: /words/:title/
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
-  - jekyll-sitemap
 
 defaults:
   - scope:

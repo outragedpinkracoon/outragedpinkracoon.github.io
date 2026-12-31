@@ -80,7 +80,7 @@ Each page's front matter supplies its search title, description and social
 preview image. `jekyll-seo-tag` renders these along with canonical URLs and
 structured data; keep `url` in `_config.yml` set to the public HTTPS domain.
 
-`jekyll-sitemap` generates `/sitemap.xml`. `/image-sitemap.xml` automatically
+`sitemap.xml` lists the site pages plus every tool in `_data/tools.yml`. `/image-sitemap.xml` automatically
 lists full-size images from the two gallery data files, so prepared images
 stay out until added to a gallery. Both sitemaps are advertised in `/robots.txt`.
 

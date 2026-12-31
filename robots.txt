@@ -8,4 +8,3 @@ Allow: /
 
 Sitemap: {{ '/sitemap.xml' | absolute_url }}
 Sitemap: {{ '/image-sitemap.xml' | absolute_url }}
-Sitemap: https://www.outragedpinkracoon.com/dos1-planner/sitemap.xml

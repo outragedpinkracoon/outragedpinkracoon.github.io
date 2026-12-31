@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Little tools by Valerie Dryden
-description: "Small, handmade tools by Valerie Dryden, including a Divinity: Original Sin Enhanced Edition build planner and crafting recipes."
+description: "Small, handmade tools by Valerie Dryden, including a Divinity: Original Sin Enhanced Edition build planner, crafting recipes and WTF Mercury, a sweary astrology calendar."
 permalink: /tools/
 ---
 
@@ -9,14 +9,12 @@ permalink: /tools/
   <a class="tools-back" href="{{ "/" | relative_url }}">← Back to home</a>
   <h1>Little <em>tools</em><span aria-hidden="true">.</span></h1>
   <ul class="tools-list">
+    {%- for tool in site.data.tools %}
     <li>
-      <a href="/dos1-planner/">Divinity Original Sin Enhanced Edition Build Planner ↗</a>
-      <p>Respeccing is a pain, so plan before you commit.</p>
+      <a href="{{ tool.url | relative_url }}">{{ tool.name }} ↗</a>
+      <p>{{ tool.blurb }}</p>
     </li>
-    <li>
-      <a href="/dos1-planner/crafting.html">Divinity Original Sin Enhanced Edition Crafting Recipes ↗</a>
-      <p>499 recipes the game tells you nothing about.</p>
-    </li>
+    {%- endfor %}
   </ul>
   <footer class="colophon"><a href="{{ "/" | relative_url }}">← Outraged Pink Racoon</a><span>© 2026 outragedpinkracoon</span></footer>
 </div>
