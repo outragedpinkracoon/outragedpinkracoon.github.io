@@ -18,7 +18,7 @@ image:
     
     <a class="destination destination-games" href="https://outragedracoongames.itch.io/"><span>Games</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
-    <a class="destination destination-advent" href="{{ "/questionable-advent/" | relative_url }}"><span>The Questionable Advent</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
+    <a class="destination destination-eggy" href="{{ "/januareggy/" | relative_url }}"><span>Januar-eggy</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
     <a class="destination destination-coaching" href="https://www.outragedracooncoaching.com/"><span>Coaching</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
@@ -29,4 +29,4 @@ image:
   </nav>
 </section>
 
-<footer class="colophon"><a href="https://www.linkedin.com/in/outragedpinkracoon/" rel="me">LinkedIn ↗</a><a class="colophon-advent" href="{{ "/questionable-advent/" | relative_url }}">The Questionable Advent ↗</a><span>© 2026 outragedpinkracoon</span></footer>
+<footer class="colophon"><a href="https://www.linkedin.com/in/outragedpinkracoon/" rel="me">LinkedIn ↗</a><a class="colophon-eggy" href="{{ "/januareggy/" | relative_url }}">Januar-eggy ↗</a><span>© 2026 outragedpinkracoon</span></footer>

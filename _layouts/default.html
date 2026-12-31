@@ -18,6 +18,10 @@
     {% if page.art %}
     <link rel="stylesheet" href="{{ '/assets/css/art.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% endif %}
+    {% if page.eggy %}
+    <link rel="stylesheet" href="{{ '/assets/css/januareggy.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script src="{{ '/assets/js/januareggy.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    {% endif %}
     {% if page.advent %}
     <link rel="stylesheet" href="{{ '/assets/css/advent.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     <script src="{{ '/assets/js/advent.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
