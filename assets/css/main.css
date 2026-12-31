@@ -70,3 +70,13 @@ main { overflow: clip; }
   .colophon { padding: 1rem 5vw; font-size: .55rem; }
   .colophon > span:first-child { max-width: 12rem; }
 }
+
+.tools-page { max-width: 960px; margin: 0 auto; padding: 2rem 5vw 0; }
+.tools-back { font-family: var(--font-mono); font-size: .65rem; text-transform: uppercase; letter-spacing: .07em; text-decoration: none; }
+.tools-page h1 { margin: 3rem 0; font-family: var(--font-editorial); font-size: clamp(3.5rem, 12vw, 8rem); line-height: .9; letter-spacing: -.06em; }
+.tools-page h1 span { color: var(--color-accent); }
+.tools-list { list-style: none; margin: 0 0 6rem; padding: 0; }
+.tools-list li { padding: 1.5rem 0; border-top: 1px solid var(--color-text); }
+.tools-list a { font-family: var(--font-editorial); font-size: clamp(1.8rem, 5vw, 3rem); text-decoration: none; }
+.tools-list a:hover, .tools-back:hover { color: var(--color-accent); }
+.tools-page > .colophon { padding-left: 0; padding-right: 0; }

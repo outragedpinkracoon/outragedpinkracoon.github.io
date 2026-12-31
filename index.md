@@ -29,4 +29,4 @@ image:
   </nav>
 </section>
 
-<footer class="colophon"><a href="https://www.linkedin.com/in/outragedpinkracoon/" rel="me">LinkedIn ↗</a><a class="colophon-eggy" href="{{ "/januareggy/" | relative_url }}">Januar-eggy ↗</a><span>© 2026 outragedpinkracoon</span></footer>
+<footer class="colophon"><a href="https://www.linkedin.com/in/outragedpinkracoon/" rel="me">LinkedIn ↗</a><a class="colophon-eggy" href="{{ "/januareggy/" | relative_url }}">Januar-eggy ↗</a><a href="{{ "/tools/" | relative_url }}">Little tools ↗</a><span>© 2026 outragedpinkracoon</span></footer>
