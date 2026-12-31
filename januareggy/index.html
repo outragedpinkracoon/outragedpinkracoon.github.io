@@ -1,21 +1,29 @@
 ---
 layout: default
-title: Januar-eggy
-description: "31 eggy drawing prompts, one for every day of January, from Outraged Pink Racoon. Draw along and share with #Januareggy."
+title: "Januar-eggy 2027: 31 egg drawing prompts for January"
+description: "A free January drawing challenge: 31 egg prompts, a new one every day. Draw it, give it legs, share it with #Januareggy. The only rule is to have fun."
 permalink: /januareggy/
 image:
-  path: /assets/images/januareggy/31.jpg
-  alt: A full English breakfast with beans and vine tomatoes on a wooden table.
+  path: /assets/images/januareggy-share.png
+  width: 1200
+  height: 630
+  alt: "Januar-eggy 2027 in big lettering beside a snapshot of a fried egg on pink, captioned Hello There."
 eggy: true
 eggy_year: 2027
 ---
 <div class="eggy" data-year="{{ page.eggy_year }}">
   <nav class="eggy-nav" aria-label="Januar-eggy navigation"><a href="{{ "/" | relative_url }}">← Outraged Pink Racoon</a></nav>
   <header class="eggy-heading">
-    <p class="eggy-kicker">1–31 January {{ page.eggy_year }}</p>
-    <h1>Januar<span class="eggy-hyphen">-</span><em>eggy<span class="eggy-yolk" aria-hidden="true"></span></em></h1>
-    <p class="eggy-blurb">31 days, 31 eggs. A new one gets chucked on the table every day. Draw it, mangle it, give it legs. No rules, no pressure, no refunds.</p>
-    <p class="eggy-small">The photos are just prompts, all from Unsplash. The drawings are yours. Share them with <strong>#Januareggy</strong>.</p>
+    <p class="eggy-kicker">1-31 January {{ page.eggy_year }}</p>
+    <h1>Januar<span class="eggy-hyphen">-</span><em>eggy{% include icons/egg.svg %}</em></h1>
+    <div class="eggy-intro">
+      <p class="eggy-lede">31 days, <em>31 eggs.</em></p>
+      <div class="eggy-body">
+        <p class="eggy-blurb">A new one pops up every day. Draw it, give it legs, give it to something to eat. <mark>The only rule is to have fun.</mark></p>
+        <p class="eggy-small">The photos are just prompts, all from Unsplash. Share them on Cara/Substack/Instagram with <strong>#Januareggy</strong>.</p>
+      </div>
+      <p class="eggy-love">{% include icons/egg.svg %}<span>I love drawing eggs and I hope you do too!</span></p>
+    </div>
   </header>
   <ol class="table">
     {% for d in site.data.januareggy %}

@@ -8,9 +8,16 @@
 .eggy h1 em { display: block; font-family: var(--font-editorial); font-weight: 400; text-transform: none; font-size: 1.25em; margin-left: 1.2em; transform: rotate(-4deg); }
 .eggy-hyphen { color: var(--color-accent); }
 /* A fried egg where a full stop ought to be. */
-.eggy-yolk { display: inline-block; width: .34em; height: .29em; margin-left: .05em; border-radius: 48% 52% 60% 40% / 55% 45% 55% 45%; background: radial-gradient(circle at 55% 48%, #ffad0a 0 27%, #fff8ea 29%); }
-.eggy-blurb { max-width: 28ch; margin: clamp(3rem, 6vw, 6rem) 0 1rem; font-family: var(--font-editorial); font-size: clamp(1.5rem, 3vw, 2.5rem); line-height: 1.1; }
-.eggy-small { max-width: 52ch; line-height: 1.6; }
+.eggy h1 .egg-icon { width: .42em; height: .35em; margin-left: .08em; transform: rotate(-8deg); }
+.eggy-intro { display: grid; gap: 2rem; margin-top: clamp(3rem, 8vw, 8rem); }
+.eggy-lede { margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: clamp(2.75rem, 9vw, 8rem); line-height: .85; }
+.eggy-lede em { display: block; font-family: var(--font-editorial); font-weight: 400; text-transform: none; color: var(--color-accent); }
+.eggy-blurb { max-width: 26ch; margin: 0 0 1.5rem; font-family: var(--font-editorial); font-size: clamp(1.5rem, 2.6vw, 2.25rem); line-height: 1.2; }
+.eggy-blurb mark { color: inherit; background: none; text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: .14em; text-underline-offset: .18em; }
+.eggy-small { max-width: 48ch; margin: 0; line-height: 1.6; }
+.eggy-love { justify-self: end; width: min(18rem, 88%); margin: 0; text-align: center; font-family: var(--font-editorial); font-style: italic; font-size: clamp(1.25rem, 6vw, 1.6rem); line-height: 1.15; transform: rotate(-4deg); }
+.eggy-love .egg-icon { display: block; width: 100%; height: auto; margin-bottom: .75rem; }
+@media (min-width: 52rem) { .eggy-intro { grid-template-columns: 1fr 1fr; align-items: start; column-gap: 4rem; } .eggy-lede { grid-column: 1 / -1; } .eggy-love { justify-self: center; } }
 .table { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; list-style: none; margin: 0; padding: 1rem 0 3rem; }
 .snap { --tilt: -5deg; --drop: 0rem; width: clamp(14rem, 24vw, 21rem); max-width: 100%; margin: 1rem -.35rem; transform: translateY(var(--drop)) rotate(var(--tilt)); }
 .snap[hidden] { display: none; }
