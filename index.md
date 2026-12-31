@@ -13,7 +13,7 @@ image:
   <a class="heckle" href="{{ "/wtf-mercury/" | relative_url }}" data-goatcounter-click="home-wtf-mercury"><span class="heckle-wtf">WTF, <span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></span><em>Mercury?</em></a>
   <nav class="destinations" aria-label="Explore my work">
     
-    <a class="destination destination-photography" href="{{ "/photography/" | relative_url }}"><span>Photography</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
+    <a class="destination destination-coaching" href="https://www.outragedracooncoaching.com/" data-goatcounter-click="out-coaching"><span>Coaching</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
     <a class="destination destination-art" href="{{ "/art/" | relative_url }}"><span>Art</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
@@ -21,7 +21,7 @@ image:
     
     <a class="destination destination-eggy" href="{{ "/januareggy/" | relative_url }}">{% include icons/egg.svg %}<span>Januar-eggy</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
-    <a class="destination destination-coaching" href="https://www.outragedracooncoaching.com/" data-goatcounter-click="out-coaching"><span>Coaching</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
+    <a class="destination destination-photography" href="{{ "/photography/" | relative_url }}"><span>Photography</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
     <a class="destination destination-course" href="https://www.outragedracooncoaching.com/holy-shit-im-a-manager/" data-goatcounter-click="out-course"><span><span>Online</span> <span>course</span></span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
     
