@@ -10,6 +10,7 @@ image:
 <section class="poster" aria-labelledby="site-title">
   <div class="burst" aria-hidden="true">{% include icons/burst.svg %}</div>
   <h1 id="site-title"><span class="title-outraged">Outraged</span><span class="title-racoon"><em>Pink</em> Racoon<span class="full-stop">.</span></span></h1>
+  <a class="heckle" href="{{ "/wtf-mercury/" | relative_url }}" data-goatcounter-click="home-wtf-mercury"><span class="heckle-wtf">WTF, <span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></span><em>Mercury?</em></a>
   <nav class="destinations" aria-label="Explore my work">
     
     <a class="destination destination-photography" href="{{ "/photography/" | relative_url }}"><span>Photography</span><span class="arrow" aria-hidden="true">{% include icons/arrow-up-right.svg %}</span></a>
